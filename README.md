@@ -44,8 +44,8 @@ React, Next.js, TypeScript를 중심으로 웹 제품을 개발하고 있습니�
 ### Latest
 
 <!-- BLOG-POST-LIST:START -->
+- [아이콘 패키지 이관을 위한 회귀 테스트 적용기](https://nninyeong.tistory.com/188) — 2026.11.26
 - [게시글 작성 API로 살펴보는 백엔드 요청 처리 흐름](https://nninyeong.tistory.com/187) — 2026.11.19
 - [브라우저 창 사이의 메시지 통신: postMessage 이해하기](https://nninyeong.tistory.com/186) — 2026.11.14
-- [새 창을 열면 브라우저에는 어떤 관계가 만들어질까?](https://nninyeong.tistory.com/185) — 2026.11.06
 
 <!-- BLOG-POST-LIST:END -->
