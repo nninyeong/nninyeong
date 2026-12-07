@@ -44,8 +44,8 @@ React, Next.js, TypeScript를 중심으로 웹 제품을 개발하고 있습니�
 ### Latest
 
 <!-- BLOG-POST-LIST:START -->
+- [Next.js 이미지 최적화, 꼭 써야 할까?](https://nninyeong.tistory.com/189) — 2026.12.06
 - [아이콘 패키지 이관을 위한 회귀 테스트 적용기](https://nninyeong.tistory.com/188) — 2026.11.26
 - [게시글 작성 API로 살펴보는 백엔드 요청 처리 흐름](https://nninyeong.tistory.com/187) — 2026.11.19
-- [브라우저 창 사이의 메시지 통신: postMessage 이해하기](https://nninyeong.tistory.com/186) — 2026.11.14
 
 <!-- BLOG-POST-LIST:END -->
