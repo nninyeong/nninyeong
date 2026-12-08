@@ -36,8 +36,8 @@ React, Next.js, TypeScript를 중심으로 웹 제품을 개발하고 있습니�
 
 - [아이콘 패키지 이관을 위한 회귀 테스트 적용기](https://nninyeong.tistory.com/188)  
   운영 중인 서비스에서 아이콘 패키지를 이관하며, 시각적 회귀 테스트로 변경 전후의 화면을 비교한 과정을 정리했습니다.
-- [브라우저는 어떻게 화면을 그릴까? — 렌더링 파이프라인부터 Compositing Layer까지](https://nninyeong.tistory.com/180)  
-  렌더링 버그의 원인을 따라가며 브라우저의 Parse부터 Composite까지 정리했습니다.
+- [Next.js 이미지 최적화, 꼭 써야 할까?](https://nninyeong.tistory.com/189)  
+  실제 서비스에서 일부 이미지의 변환을 생략한 경험을 바탕으로, Next.js 이미지 최적화가 어떻게 동작하고 어떤 경우에 필요한지 정리했습니다.
 - [[Next.js / Tanstack Query] 내 prefetchQuery가 작동하지 않는 이유](https://nninyeong.tistory.com/151)  
   서버와 클라이언트의 실행 환경 차이를 추적해 스티커 에셋의 로딩 지연을 개선한 과정을 정리했습니다.
 
